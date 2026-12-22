@@ -1,15 +1,17 @@
 ﻿# Hardware
 
-Camada fisica do projeto: eletronica de controle/potencia, estrutura mecanica e transmissao com redutor planetario.
+Camada fisica do projeto: eletronica de controle/potencia, estrutura mecanica e transmissao com redutor planetario proprio.
 
 ## Estrutura
 
 ```text
 hardware/
-├── eletronica/
-├── esqueleto/
-└── redutor-planetario/
+├── eletronica/      esquemas, pinos, compras e ordem de teste
+├── esqueleto/       base cônica e estrutura do braço, desenhadas no Fusion
+└── redutor/         redutores 28:1 próprios (modelos, Fusion e referência)
 ```
+
+Os redutores de 87 e 95 mm estão prontos no Fusion e em STL (`redutor/modelos`). Nada foi impresso ainda.
 
 ## Objetivo da pasta
 

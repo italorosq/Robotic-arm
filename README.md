@@ -3,6 +3,17 @@
 Projeto de um braco robotico controlado por multiplos ESP32 e supervisao por visao computacional.
 O sistema usa malha fechada: a camera observa, o software calcula erro/acao e os ESP32 executam e retornam telemetria.
 
+![Base e ombro girando no Fusion](docs/video/robo_girando.gif)
+
+Base e ombro girando no Fusion, com os redutores 28:1 do projeto. Nada foi impresso ainda.
+
+**Por onde comecar**
+
+- [Fases do desenho no Fusion](docs/README.md): o que ja esta desenhado, com imagens e video
+- [Redutores 28:1](hardware/redutor/README.md): arquivos para imprimir e montagem
+- [Base, ombro e tampa](hardware/esqueleto/README.md): pecas, parafusos e ordem de montagem
+- [Eletronica](hardware/eletronica/README.md): esquemas, pinos e ordem de teste
+
 ## Objetivos do projeto
 
 - Controlar juntas do braco com resposta previsivel e repetivel.
@@ -22,22 +33,26 @@ O sistema usa malha fechada: a camera observa, o software calcula erro/acao e os
 
 ```text
 .
-├── codigo/
-│   ├── README.md
-│   ├── esp-firmware/
-│   │   └── README.md
-│   └── visao-computacional/
-│       └── README.md
+├── docs/                   fases do desenho no Fusion, imagens e video
+├── codigo/                 firmware dos ESP32 e visao computacional
 ├── hardware/
-│   ├── README.md
-│   ├── eletronica/
-│   │   └── README.md
-│   ├── esqueleto/
-│   │   └── README.md
-│   └── redutor-planetario/
-│       └── README.md
+│   ├── eletronica/         esquemas, pinos, compras e ordem de teste
+│   ├── esqueleto/          base conica, junta, ombro e tampa, no Fusion
+│   └── redutor/            redutores 28:1 de 87 e 95 mm (modelos e desenho no Fusion)
 └── README.md
 ```
+
+## Estado atual
+
+Em 22/12/2026. Nenhuma peca foi impressa, montada ou testada com carga.
+
+| Parte | Situacao |
+|---|---|
+| Redutores 28:1 de 87 e 95 mm | desenhados no Fusion, com STL para imprimir |
+| Base, junta, ombro e tampa | desenhados no Fusion, com STL; base e ombro ja giram no desenho |
+| Cotovelo, punho e garra | a desenhar |
+| Eletronica | esquemas completos (24 V, 5 V, 6 V, ESP32, TB6600, MT6835); nada ligado |
+| Firmware e visao computacional | nao comecados |
 
 ## Lista BOM (resumo)
 
