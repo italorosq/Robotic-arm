@@ -31,6 +31,8 @@ bater no fundo do furo), 6 M3x12 (tampa), 4 M3x12 (fundo, para prender no cone o
 em furos de 2,5 mm. No fundo o furo tem 10 mm; na saída, 4,2 mm, então ali o parafuso entra no máximo 4 mm. Aperte com a mão e
 evite tirar e pôr muitas vezes.
 
+O furo em D do solar tem 5,5 mm nos dois tamanhos, para o eixo de 5 mm do motor.
+
 ## Montagem
 
 1. Prenda o corpo no motor com os 4 M3x6, por dentro e por cima.
