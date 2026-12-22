@@ -35,7 +35,7 @@ O redutor sempre é parafusado nas duas peças da junta. O encaixe é o mesmo no
 - **Saída:** 6 furos de 3,4 mm (30, 90, 150 graus...), no raio de 20 mm (87 mm) ou 25 mm (95 mm). O parafuso pode entrar **no
   máximo 4 mm** na saída: mais que isso, ele bate nas engrenagens. Com M3x12, deixe pouco mais de 8 mm de plástico sob a cabeça.
 
-A base e o ombro já usam esse encaixe ([`../esqueleto`](../esqueleto)). O cotovelo e o punho ainda não foram desenhados.
+A base e o ombro já usam esse encaixe ([`../esqueleto`](../esqueleto)). O cotovelo e o punho também ([`../braco`](../braco)).
 
 ## Imprimir
 

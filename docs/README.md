@@ -2,11 +2,13 @@
 
 O que já está desenhado no Fusion, na ordem em que foi feito. Tudo fica no arquivo **Robo 5 eixos**.
 
+<img src="img/fase5_braco_dobrado.jpg" width="560" alt="Robô com o braço dobrado">
+
 ![Base e ombro girando](video/robo_girando.gif)
 
 [Vídeo em qualidade maior (MP4)](video/robo_girando.mp4)
 
-> **Situação em 22/12/2026:** desenhado e conferido no Fusion. Nenhuma peça foi impressa, montada ou testada com carga.
+> **Situação em 22/12/2026:** desenhado e conferido no Fusion. Nada foi montado nem testado com carga.
 
 | Fase | Quando | O que ficou pronto |
 |---|---|---|
@@ -14,7 +16,9 @@ O que já está desenhado no Fusion, na ordem em que foi feito. Tudo fica no arq
 | [2. Base cônica](#2-base-cônica) | 20 e 21/12/2026 | cone que prende o robô na mesa |
 | [3. Junta e ombro](#3-junta-e-ombro) | 22/12/2026 | duas peças que ligam os dois redutores |
 | [4. Tampa Estrela Polar](#4-tampa-estrela-polar) | 22/12/2026 | fecha a traseira do ombro |
-| [5. Movimento](#5-movimento) | 22/12/2026 | juntas de giro da base e do ombro |
+| [5. Braço e cotovelo](#5-braço-e-cotovelo) | 22/12/2026 | braço de 250 mm e antebraço de 200 mm |
+| [6. Punho](#6-punho) | 22/12/2026 | dois eixos: dobrar e girar a ponta |
+| [7. Movimento](#7-movimento) | 22/12/2026 | os 5 eixos giram no desenho |
 
 As peças são presas entre si com M3x12, que fazem rosca direto no plástico. O motor usa M3x6, e a base vai na mesa com
 parafusos de 5 mm.
@@ -66,12 +70,30 @@ Peças para imprimir: [`modelos`](../hardware/redutor/modelos). Montagem e parâ
 - Fecha a traseira do ombro com 4 parafusos por fora e tem um recorte embaixo para os fios.
 - Sobram 25 mm entre a tampa e um motor de 60 mm, para o sensor e os fios.
 
-## 5. Movimento
+## 5. Braço e cotovelo
 
-A base e a saída do ombro giram no Fusion com as próprias engrenagens dos redutores, em 28:1, como no vídeo do começo.
+| Robô montado | Cotovelo |
+|---|---|
+| <img src="img/fase5_braco_montado.jpg" width="300" alt="Robô montado, braço em pé"> | <img src="img/fase5_cotovelo.jpg" width="460" alt="Cotovelo, com a tampa da estrela"> |
+
+- **Tubos em colmeia:** 60 mm de diâmetro e parede de 3 mm. Encaixam 20 mm em cada ponta e são presos com 6 parafusos em volta.
+- **Pé:** parafusa na saída do redutor. **Copo:** guarda o motor e segura o redutor seguinte, como no ombro.
+- **Medidas:** 250 mm do ombro ao cotovelo e 200 mm do cotovelo ao punho.
+
+## 6. Punho
+
+<img src="img/fase6_punho.jpg" width="560" alt="Punho e giro">
+
+- **Dois eixos:** um dobra a ponta, o outro gira a ponta. Os dois usam redutor de 87 mm com motor de 23 mm.
+- **Saída livre:** os 6 furos da última saída verde esperam a garra.
+
+## 7. Movimento
+
+Os 5 eixos giram no Fusion com as próprias engrenagens dos redutores, em 28:1. O vídeo mostra a base e o ombro.
 
 - A base dá a volta completa, com 1 mm de folga entre a junta azul e o anel preto.
-- Nas 3 posições conferidas nenhuma peça bateu. Houve só um toque de 0,05 mm³ entre dentes, menor que a folga de impressão.
+- Na base e no ombro, nas 3 posições conferidas, nenhuma peça bateu. Houve só um toque de 0,05 mm³ entre dentes, menor que a folga de impressão.
+- Ombro: 105 graus para cada lado. Cotovelo: 155. Punho e giro são livres. Limites e carga: [`hardware/braco`](../hardware/braco).
 - Os fios não entraram nessa conferência.
 
 Medidas, parafusos, ordem de montagem e como animar: [`hardware/esqueleto`](../hardware/esqueleto).
@@ -79,4 +101,4 @@ Medidas, parafusos, ordem de montagem e como animar: [`hardware/esqueleto`](../h
 ## O que falta no Fusion
 
 - [ ] Suporte do sensor atrás dos motores.
-- [ ] Cotovelo, punho e garra, com o [encaixe padrão das juntas](../hardware/redutor/README.md#encaixe-padrão-nas-juntas).
+- [ ] Garra.

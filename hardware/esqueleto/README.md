@@ -1,6 +1,6 @@
 # Esqueleto
 
-Subpasta para componentes estruturais do braco robotico.
+Base, junta, ombro e tampa. O resto do robo, do ombro ate o punho, esta em [`../braco`](../braco).
 
 ## Conteudo atual
 

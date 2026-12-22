@@ -3,15 +3,18 @@
 Projeto de um braco robotico controlado por multiplos ESP32 e supervisao por visao computacional.
 O sistema usa malha fechada: a camera observa, o software calcula erro/acao e os ESP32 executam e retornam telemetria.
 
-![Base e ombro girando no Fusion](docs/video/robo_girando.gif)
+<img src="docs/img/fase5_braco_dobrado.jpg" width="560" alt="Robo no Fusion, com o braco dobrado">
 
-Base e ombro girando no Fusion, com os redutores 28:1 do projeto. Nada foi impresso ainda.
+Os 5 eixos do robo no Fusion, com os redutores 28:1 do projeto. Ainda nao foi montado nem testado.
+
+![Base e ombro girando no Fusion](docs/video/robo_girando.gif)
 
 **Por onde comecar**
 
 - [Fases do desenho no Fusion](docs/README.md): o que ja esta desenhado, com imagens e video
 - [Redutores 28:1](hardware/redutor/README.md): arquivos para imprimir e montagem
 - [Base, ombro e tampa](hardware/esqueleto/README.md): pecas, parafusos e ordem de montagem
+- [Braco e punho](hardware/braco/README.md): pecas, parafusos, montagem, giro e carga
 - [Eletronica](hardware/eletronica/README.md): esquemas, pinos e ordem de teste
 
 ## Objetivos do projeto
@@ -36,6 +39,7 @@ Base e ombro girando no Fusion, com os redutores 28:1 do projeto. Nada foi impre
 ├── docs/                   fases do desenho no Fusion, imagens e video
 ├── codigo/                 firmware dos ESP32 e visao computacional
 ├── hardware/
+│   ├── braco/              braco de 250 mm, antebraco de 200 mm e punho
 │   ├── eletronica/         esquemas, pinos, compras e ordem de teste
 │   ├── esqueleto/          base conica, junta, ombro e tampa, no Fusion
 │   └── redutor/            redutores 28:1 de 87 e 95 mm (modelos e desenho no Fusion)
@@ -44,13 +48,14 @@ Base e ombro girando no Fusion, com os redutores 28:1 do projeto. Nada foi impre
 
 ## Estado atual
 
-Em 22/12/2026. Nenhuma peca foi impressa, montada ou testada com carga.
+Em 22/12/2026. Nada foi montado nem testado com carga.
 
 | Parte | Situacao |
 |---|---|
 | Redutores 28:1 de 87 e 95 mm | desenhados no Fusion, com STL para imprimir |
 | Base, junta, ombro e tampa | desenhados no Fusion, com STL; base e ombro ja giram no desenho |
-| Cotovelo, punho e garra | a desenhar |
+| Braco, cotovelo e punho | desenhados no Fusion, com STL; os 5 eixos giram no desenho |
+| Garra | a desenhar |
 | Eletronica | esquemas completos (24 V, 5 V, 6 V, ESP32, TB6600, MT6835); nada ligado |
 | Firmware e visao computacional | nao comecados |
 

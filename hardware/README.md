@@ -6,12 +6,14 @@ Camada fisica do projeto: eletronica de controle/potencia, estrutura mecanica e 
 
 ```text
 hardware/
+├── braco/           braço, antebraço e punho, desenhados no Fusion
 ├── eletronica/      esquemas, pinos, compras e ordem de teste
-├── esqueleto/       base cônica e estrutura do braço, desenhadas no Fusion
+├── esqueleto/       base cônica, junta, ombro e tampa, desenhados no Fusion
 └── redutor/         redutores 28:1 próprios (modelos, Fusion e referência)
 ```
 
-Os redutores de 87 e 95 mm estão prontos no Fusion e em STL (`redutor/modelos`). Nada foi impresso ainda.
+Os redutores de 87 e 95 mm estão prontos no Fusion e em STL (`redutor/modelos`), e o braço até o
+punho em `braco/modelos`. Nada foi montado ainda.
 
 ## Objetivo da pasta
 
@@ -30,7 +32,7 @@ Os redutores de 87 e 95 mm estão prontos no Fusion e em STL (`redutor/modelos`)
 - Pecas impressas 3D do esqueleto e acoplamentos
 - Conjunto de redutor planetario e fixadores
 
-Detalhamento por item em hardware/eletronica/README.md e hardware/esqueleto/README.md.
+Detalhamento por item em hardware/eletronica/README.md, hardware/esqueleto/README.md e hardware/braco/README.md.
 
 ## Checklist de implementacao (hardware)
 
