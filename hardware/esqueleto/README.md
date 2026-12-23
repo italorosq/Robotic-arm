@@ -1,6 +1,6 @@
 # Esqueleto
 
-Base, junta, ombro e tampa. O resto do robo, do ombro ate o punho, esta em [`../braco`](../braco).
+Base, junta, ombro e tampa. O braco e o cotovelo estao em [`../braco`](../braco).
 
 ## Conteudo atual
 
@@ -8,7 +8,7 @@ Base, junta, ombro e tampa. O resto do robo, do ombro ate o punho, esta em [`../
 - `img/`: imagens da montagem
 - `corpobase.stl` e `acopladorbase.stl`: primeiros arquivos do projeto, guardados como registro
 
-Resumo com imagens: [fases do desenho no Fusion](../../docs/README.md). Video girando:
+Resumo com imagens: [fases do projeto](../../docs/README.md). Video girando:
 [robo_girando.mp4](../../docs/video/robo_girando.mp4).
 
 ## Objetivo mecanico
@@ -53,7 +53,7 @@ No mesmo arquivo **Robo 5 eixos**, em três peças separadas para imprimir:
 ![Por trás, com a placa que prende o redutor](img/ombro_por_tras.png)
 ![Tampa Estrela Polar](img/tampa_polar.png)
 
-Todos os parafusos são M3x12 e fazem rosca no plástico, sem inserto:
+Todos os parafusos são M3x12 e fazem rosca no plástico, sem inserto, em furos de 2,8 mm:
 
 | Onde | Qtd | Entra |
 |---|---:|---:|
