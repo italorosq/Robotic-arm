@@ -1,11 +1,13 @@
 # Redutores 28:1 para NEMA 17
 
-Desenho próprio: planetário composto de 28:1, com mancal de esferas de airsoft de 6 mm e graxa branca. Nada foi impresso
-nem testado com carga.
+Desenho próprio: planetário composto de 28:1, com mancal de esferas de airsoft de 6 mm e graxa branca. O de 87 mm já foi
+impresso e montado. Nenhum foi testado com carga.
+
+<img src="fusion/img/7_montado.jpg" width="420" alt="Redutor de 87 mm impresso e montado">
 
 | | 87 mm | 95 mm (ombro) |
 |---|---|---|
-| Onde vai | base, cotovelo e punho | ombro |
+| Onde vai | base e cotovelo | ombro |
 | Torque que o dente aguenta (estimado, PETG) | 7,3 N·m | 9,5 N·m |
 | Diâmetro x altura | 87 x 33 mm | 95 x 36 mm |
 | Esferas de airsoft de 6 mm | 30 | 34 |
@@ -35,7 +37,7 @@ O redutor sempre é parafusado nas duas peças da junta. O encaixe é o mesmo no
 - **Saída:** 6 furos de 3,4 mm (30, 90, 150 graus...), no raio de 20 mm (87 mm) ou 25 mm (95 mm). O parafuso pode entrar **no
   máximo 4 mm** na saída: mais que isso, ele bate nas engrenagens. Com M3x12, deixe pouco mais de 8 mm de plástico sob a cabeça.
 
-A base e o ombro já usam esse encaixe ([`../esqueleto`](../esqueleto)). O cotovelo e o punho também ([`../braco`](../braco)).
+A base e o ombro já usam esse encaixe ([`../esqueleto`](../esqueleto)). O cotovelo também ([`../braco`](../braco)).
 
 ## Imprimir
 
