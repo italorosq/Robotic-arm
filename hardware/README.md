@@ -6,14 +6,14 @@ Camada fisica do projeto: eletronica de controle/potencia, estrutura mecanica e 
 
 ```text
 hardware/
-├── braco/           braço, antebraço e punho, desenhados no Fusion
+├── braco/           braço e cotovelo, desenhados no Fusion
 ├── eletronica/      esquemas, pinos, compras e ordem de teste
 ├── esqueleto/       base cônica, junta, ombro e tampa, desenhados no Fusion
 └── redutor/         redutores 28:1 próprios (modelos, Fusion e referência)
 ```
 
 Os redutores de 87 e 95 mm estão prontos no Fusion e em STL (`redutor/modelos`), e o braço até o
-punho em `braco/modelos`. Nada foi montado ainda.
+cotovelo em `braco/modelos`. O redutor de 87 mm já foi impresso e montado, ainda sem teste de carga.
 
 ## Objetivo da pasta
 

@@ -3,18 +3,20 @@
 Projeto de um braco robotico controlado por multiplos ESP32 e supervisao por visao computacional.
 O sistema usa malha fechada: a camera observa, o software calcula erro/acao e os ESP32 executam e retornam telemetria.
 
-<img src="docs/img/fase5_braco_dobrado.jpg" width="560" alt="Robo no Fusion, com o braco dobrado">
+<img src="docs/img/fase5_braco_dobrado.jpg" width="560" alt="Robo no Fusion, ate o cotovelo">
 
-Os 5 eixos do robo no Fusion, com os redutores 28:1 do projeto. Ainda nao foi montado nem testado.
+O robo no Fusion ate o cotovelo, com os redutores 28:1 do projeto. O primeiro redutor ja foi impresso e montado:
+
+<img src="docs/img/fase7_montado.jpg" width="360" alt="Redutor de 87 mm impresso e montado">
 
 ![Base e ombro girando no Fusion](docs/video/robo_girando.gif)
 
 **Por onde comecar**
 
-- [Fases do desenho no Fusion](docs/README.md): o que ja esta desenhado, com imagens e video
+- [Fases do projeto](docs/README.md): o que ja esta feito, com imagens, fotos e video
 - [Redutores 28:1](hardware/redutor/README.md): arquivos para imprimir e montagem
 - [Base, ombro e tampa](hardware/esqueleto/README.md): pecas, parafusos e ordem de montagem
-- [Braco e punho](hardware/braco/README.md): pecas, parafusos, montagem, giro e carga
+- [Braco e cotovelo](hardware/braco/README.md): pecas, parafusos, montagem, resistencia e carga
 - [Eletronica](hardware/eletronica/README.md): esquemas, pinos e ordem de teste
 
 ## Objetivos do projeto
@@ -36,10 +38,10 @@ Os 5 eixos do robo no Fusion, com os redutores 28:1 do projeto. Ainda nao foi mo
 
 ```text
 .
-├── docs/                   fases do desenho no Fusion, imagens e video
+├── docs/                   fases do projeto, imagens, fotos e video
 ├── codigo/                 firmware dos ESP32 e visao computacional
 ├── hardware/
-│   ├── braco/              braco de 250 mm, antebraco de 200 mm e punho
+│   ├── braco/              braco de 250 mm e cotovelo
 │   ├── eletronica/         esquemas, pinos, compras e ordem de teste
 │   ├── esqueleto/          base conica, junta, ombro e tampa, no Fusion
 │   └── redutor/            redutores 28:1 de 87 e 95 mm (modelos e desenho no Fusion)
@@ -48,14 +50,14 @@ Os 5 eixos do robo no Fusion, com os redutores 28:1 do projeto. Ainda nao foi mo
 
 ## Estado atual
 
-Em 22/12/2026. Nada foi montado nem testado com carga.
+Em 22/12/2026. Nada foi testado com carga.
 
 | Parte | Situacao |
 |---|---|
-| Redutores 28:1 de 87 e 95 mm | desenhados no Fusion, com STL para imprimir |
+| Redutores 28:1 de 87 e 95 mm | desenhados no Fusion, com STL; o de 87 mm foi impresso e montado |
 | Base, junta, ombro e tampa | desenhados no Fusion, com STL; base e ombro ja giram no desenho |
-| Braco, cotovelo e punho | desenhados no Fusion, com STL; os 5 eixos giram no desenho |
-| Garra | a desenhar |
+| Braco e cotovelo | desenhados no Fusion, com STL; giram no desenho |
+| Antebraco, punho e garra | a desenhar |
 | Eletronica | esquemas completos (24 V, 5 V, 6 V, ESP32, TB6600, MT6835); nada ligado |
 | Firmware e visao computacional | nao comecados |
 
