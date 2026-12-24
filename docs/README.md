@@ -8,8 +8,8 @@ O que já está feito, na ordem em que foi feito. O desenho fica no arquivo **Ro
 
 [Vídeo em qualidade maior (MP4)](video/robo_girando.mp4)
 
-> **Situação em 22/12/2026:** desenhado e conferido no Fusion até o cotovelo. O redutor de 87 mm já foi impresso
-> e montado. Nada foi testado com carga.
+> **Situação em 23/12/2026:** desenhado e conferido no Fusion até o cotovelo. O redutor de 87 mm já foi impresso
+> e montado, e o motor já gira na bancada. Nada foi testado com carga.
 
 | Fase | Quando | O que ficou pronto |
 |---|---|---|
@@ -20,6 +20,7 @@ O que já está feito, na ordem em que foi feito. O desenho fica no arquivo **Ro
 | [5. Braço e cotovelo](#5-braço-e-cotovelo) | 22/12/2026 | braço de 250 mm, com tubo de 48 mm |
 | [6. Movimento](#6-movimento) | 22/12/2026 | base, ombro e cotovelo giram no desenho |
 | [7. Primeiro redutor montado](#7-primeiro-redutor-montado) | 22/12/2026 | redutor de 87 mm impresso e montado |
+| [8. Primeiro teste na bancada](#8-primeiro-teste-na-bancada) | 23/12/2026 | motor girando; solar a corrigir |
 
 As peças são presas entre si com M3x12 (M3x10 no tubo), que fazem rosca direto no plástico. O motor usa M3x6, e a base vai na mesa com
 parafusos de 5 mm.
@@ -108,7 +109,30 @@ O redutor de 87 mm foi impresso e montado com motor, esferas e parafusos. O que 
 
 Passo a passo, com fotos: [`hardware/redutor/fusion`](../hardware/redutor/fusion/README.md#montagem).
 
-## O que falta no Fusion
+## 8. Primeiro teste na bancada
 
+<img src="img/fase8_bancada.jpg" width="520" alt="Redutor aberto, com as engrenagens à vista, ligado ao driver e ao Wemos D1 mini na protoboard">
+
+O redutor de 87 mm aberto, com o motor, o driver TMC2130 e um Wemos D1 mini na protoboard. Alimentação de 12 V e corrente de 0,67 A RMS.
+
+| Teste | Resultado |
+|---|---|
+| Motor sozinho, 1 minuto a 30 rpm, nos dois sentidos | girou suave; motor e driver no máximo mornos |
+| Motor a 90 rpm, cerca de 15 segundos | sem avisos do driver |
+| Motor no redutor aberto | o eixo patinou no solar, e os planetas não giraram |
+
+**Por que patinou:** com 5,5 mm de diâmetro e o lado chato a 2,25 mm do centro, o furo do solar deixa o eixo de 5 mm girar dentro dele.
+A correção é só no solar de baixo:
+
+- furo de 5,3 mm, com o lado chato a 2,05 mm do centro;
+- alívio redondo de 5,5 mm no lado do motor, porque o lado chato do eixo não começa na face do motor.
+
+O solar livre, em cima, continua solto no eixo: ele gira a 0,75 da velocidade do motor, e preso travaria o redutor.
+
+Ligação do driver: [`hardware/eletronica`](../hardware/eletronica/README.md#ligacao-do-teste-de-bancada).
+
+## O que falta
+
+- [ ] Corrigir o furo do solar, imprimir e repetir o teste com o redutor fechado.
 - [ ] Suporte do sensor atrás dos motores.
 - [ ] Antebraço, punho e garra.

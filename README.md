@@ -50,15 +50,15 @@ O robo no Fusion ate o cotovelo, com os redutores 28:1 do projeto. O primeiro re
 
 ## Estado atual
 
-Em 22/12/2026. Nada foi testado com carga.
+Em 23/12/2026. Nada foi testado com carga.
 
 | Parte | Situacao |
 |---|---|
-| Redutores 28:1 de 87 e 95 mm | desenhados no Fusion, com STL; o de 87 mm foi impresso e montado |
+| Redutores 28:1 de 87 e 95 mm | desenhados no Fusion, com STL; o de 87 mm foi impresso e montado; falta corrigir o furo do solar |
 | Base, junta, ombro e tampa | desenhados no Fusion, com STL; base e ombro ja giram no desenho |
 | Braco e cotovelo | desenhados no Fusion, com STL; giram no desenho |
 | Antebraco, punho e garra | a desenhar |
-| Eletronica | esquemas completos (24 V, 5 V, 6 V, ESP32, TB6600, MT6835); nada ligado |
+| Eletronica | esquemas completos (24 V, 5 V, 6 V, ESP32, TB6600, MT6835); um motor ja gira na bancada, com TMC2130 |
 | Firmware e visao computacional | nao comecados |
 
 ## Lista BOM (resumo)

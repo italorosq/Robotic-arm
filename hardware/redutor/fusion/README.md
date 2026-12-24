@@ -31,7 +31,8 @@ bater no fundo do furo), 6 M3x12 (tampa), 4 M3x12 (fundo, para prender no cone o
 em furos de 2,8 mm. No anel, o primeiro milímetro tem 3,2 mm, para o parafuso começar reto. No fundo o furo tem 10 mm; na saída, 4,2 mm, então ali o parafuso entra no máximo 4 mm. Aperte com a mão e
 evite tirar e pôr muitas vezes.
 
-O furo em D do solar tem 5,5 mm nos dois tamanhos, para o eixo de 5 mm do motor.
+O furo em D do solar tem 5,5 mm nos dois tamanhos, para o eixo de 5 mm do motor. **A corrigir:** no primeiro teste o eixo patinou nesse
+furo. As medidas novas estão na [fase 8](../../../docs/README.md#8-primeiro-teste-na-bancada).
 
 ## Montagem
 

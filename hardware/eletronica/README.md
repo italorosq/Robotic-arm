@@ -23,6 +23,29 @@ Subpasta para esquemas, pinagem, alimentacao e protecao eletrica do sistema.
 - Entradas de encoder ou sensor de posicao.
 - Linha de enable para estado seguro.
 
+## Ligacao do teste de bancada
+
+Usada no [primeiro teste do redutor](../../docs/README.md#8-primeiro-teste-na-bancada): Wemos D1 mini e driver TMC2130 em modo SPI.
+
+| TMC2130 | Liga em |
+|---|---|
+| EN | D0 |
+| STEP | D1 |
+| CS | D2 |
+| DIR | D4 |
+| SCK | D5 |
+| SDO | D6 |
+| SDI | D7 |
+| VIO | 3V3 |
+| GND (ao lado do VIO) | G |
+| VM e GND (ao lado do VM) | fonte de 12 V, com capacitor de 100 uF perto do driver |
+| M1A e M1B | uma bobina do motor |
+| M2A e M2B | a outra bobina |
+
+- Ligar primeiro os 12 V e depois o USB. Para desligar, o contrario.
+- Nunca soltar o motor com o driver ligado.
+- Os 12 V vao so no VM, nunca no D1 mini.
+
 ## Checklist de passos
 
 - [ ] Fechar diagrama eletrico inicial do no mestre.
